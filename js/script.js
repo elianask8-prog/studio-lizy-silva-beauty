@@ -12,12 +12,14 @@ const galleries = {
     "imagens/sobrancelhas/sobrancelha1.jpeg",
     "imagens/sobrancelhas/sobrancelha2.jpeg",
     "imagens/sobrancelhas/sobrancelha3.jpeg",
+    "imagens/sobrancelhas/sobrancelha4.jpeg",    
   ],
 
   cilios: [
     "imagens/cilios/cilios1.jpeg",
     "imagens/cilios/cilios2.jpeg",
     "imagens/cilios/cilios3.jpeg",
+    
   ],
 
   unhas: [
@@ -30,6 +32,13 @@ const galleries = {
     "imagens/unhas/unha7.jpeg",
     "imagens/unhas/unha8.jpeg",
     "imagens/unhas/unha9.jpeg",
+    "imagens/unhas/unha10.jpeg",
+    "imagens/unhas/unha11.jpeg",
+    "imagens/unhas/unha12.jpeg",
+    "imagens/unhas/unha13.jpeg",
+    "imagens/unhas/unha14.jpeg",
+    "imagens/unhas/unha15.jpeg",
+    
   ],
 };
 let currentGallery = [];
