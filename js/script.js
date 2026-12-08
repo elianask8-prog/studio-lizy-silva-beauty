@@ -19,6 +19,10 @@ const galleries = {
     "imagens/cilios/cilios1.jpeg",
     "imagens/cilios/cilios2.jpeg",
     "imagens/cilios/cilios3.jpeg",
+    "imagens/cilios/cilios4.jpeg",
+    "imagens/cilios/cilios5.jpeg",
+    "imagens/cilios/cilios6.jpeg",
+    "imagens/cilios/cilios7.jpeg",    
     
   ],
 
@@ -38,6 +42,24 @@ const galleries = {
     "imagens/unhas/unha13.jpeg",
     "imagens/unhas/unha14.jpeg",
     "imagens/unhas/unha15.jpeg",
+    "imagens/unhas/unha16.jpeg",
+    "imagens/unhas/unha17.jpeg",
+    "imagens/unhas/unha18.jpeg",
+    "imagens/unhas/unha19.jpeg",
+    "imagens/unhas/unha20.jpeg",
+    "imagens/unhas/unha21.jpeg",
+    "imagens/unhas/unha22.jpeg",
+    "imagens/unhas/unha23.jpeg",
+    "imagens/unhas/unha24.jpeg",
+    "imagens/unhas/unha25.jpeg",
+    "imagens/unhas/unha26.jpeg",
+    "imagens/unhas/unha27.jpeg",
+    "imagens/unhas/unha28.jpeg",
+    "imagens/unhas/unha29.jpeg",
+    "imagens/unhas/unha30.jpeg",
+    "imagens/unhas/pe1.jpeg",
+    "imagens/unhas/pe2.jpeg",
+
     
   ],
 };
